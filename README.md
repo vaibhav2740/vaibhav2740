@@ -3,7 +3,7 @@
 Software engineer at TELUS Digital, Bengaluru. IIT Roorkee '24.
 I work mostly in Go and Python, and use C++ for competitive programming.
 
-**Building [RegQube](https://regqube.com)**, a real-time gaming and social platform, with Samyak Jain.
+**Building [RegQube](https://regqube.com)**, a real-time social and gaming platform, with Samyak @sumyak Jain
 
 - Live chess with a server-authoritative engine, so clients can't fake moves or clocks
 - Echoes in the Dark, a sonar-based horror maze game with online co-op
