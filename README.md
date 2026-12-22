@@ -1,6 +1,6 @@
 ### Hi, I'm Vaibhav
 
-Backend engineer at TELUS Digital, Bengaluru. IIT Roorkee '24.
+FullStack engineer at TELUS Digital, Bengaluru. IIT Roorkee '24.
 I work mostly in Go and Python, and use C++ for competitive programming.
 
 **Building [RegQube](https://regqube.com)**, a real-time gaming and social platform, with Samyak Jain.
