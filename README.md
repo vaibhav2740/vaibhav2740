@@ -5,11 +5,6 @@ I work mostly in Go and Python, and use C++ for competitive programming.
 
 **Building [RegQube](https://regqube.com)**, a real-time social and gaming platform, with Samyak [@sumyak](https://github.com/sumyak) Jain
 
-- Live chess with a server-authoritative engine, so clients can't fake moves or clocks
-- Echoes in the Dark, a sonar-based horror maze game with online co-op
-- WebSocket messaging, communities and arcade leaderboards
-- Django, Channels, Celery, Redis, PostgreSQL, React
-
 The source is private, but the site is live. Try the arcade.
 
 **Competitive programming**
